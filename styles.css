@@ -1,0 +1,171 @@
+﻿:root {
+  --bg: #050910;
+  --ink: #e5e7eb;
+  --ink-soft: #b4bed0;
+  --line: rgba(255, 255, 255, 0.18);
+  --card: rgba(7, 12, 23, 0.72);
+  --accent: #38bdf8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+#scene-wrap {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  min-width: 0;
+  height: 100vh;
+  z-index: 0;
+}
+
+#scene {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.mannequin-loader {
+  position: fixed;
+  left: 30vw;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--ink-soft);
+  pointer-events: none;
+}
+
+.loader-ring {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  border: 4px solid rgba(56, 189, 248, 0.28);
+  border-top-color: var(--accent);
+  animation: spin 0.9s linear infinite;
+}
+
+.loader-text {
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+}
+
+.mannequin-loader.is-hidden {
+  display: none;
+}
+
+.hud {
+  position: fixed;
+  top: 14px;
+  left: 14px;
+  z-index: 3;
+  width: min(390px, calc(100vw - 28px));
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  backdrop-filter: blur(4px);
+}
+
+.hud h1 {
+  margin: 0 0 6px;
+  font-size: 1.2rem;
+}
+
+.hud p {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+  line-height: 1.4;
+}
+
+#status {
+  margin-top: 6px;
+  color: var(--accent);
+}
+
+.story {
+  position: relative;
+  z-index: 2;
+  width: min(56vw, 760px);
+  margin: 0 3vw 0 auto;
+  padding: 24vh 0 35vh;
+}
+
+.panel {
+  min-height: 72vh;
+  margin: 0 0 16vh;
+  padding: clamp(1.1rem, 2.8vw, 1.7rem);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: rgba(7, 12, 23, 0.52);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.25);
+}
+
+.panel h2 {
+  margin: 0 0 0.9rem;
+  font-size: clamp(1.4rem, 2.8vw, 2rem);
+}
+
+.panel p {
+  margin: 0 0 0.8rem;
+  max-width: 64ch;
+  line-height: 1.65;
+  color: var(--ink-soft);
+  font-size: 1.03rem;
+}
+
+.panel-neutral {
+  border-style: dashed;
+}
+
+@media (max-width: 760px) {
+  #scene-wrap {
+    width: 100vw;
+    min-width: 0;
+  }
+
+  .hud {
+    width: min(420px, calc(100vw - 28px));
+  }
+
+  .story {
+    width: calc(100% - 20px);
+    margin: 0 auto;
+    padding-top: 22vh;
+  }
+
+  .mannequin-loader {
+    left: 50%;
+    top: 42%;
+  }
+
+  .panel {
+    min-height: 66vh;
+    margin-bottom: 12vh;
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

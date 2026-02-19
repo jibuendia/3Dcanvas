@@ -1,0 +1,152 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Historia Del Baile En 3D</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="scene-wrap">
+    <canvas id="scene"></canvas>
+    <div id="mannequin-loader" class="mannequin-loader" aria-live="polite">
+      <span class="loader-ring" aria-hidden="true"></span>
+      <span class="loader-text">Cargando maniqui...</span>
+    </div>
+  </div>
+
+  <main class="story">
+    <section class="panel panel-neutral">
+      <h2>Atlas Del Baile</h2>
+      <p>
+        Desplazate para descubrir distintos estilos. El maniqui cambiara automaticamente al baile de la seccion visible.
+      </p>
+      <p>
+        Si no hay una seccion de baile activa, el personaje vuelve a la animacion por defecto: <strong>Standing Idle</strong>.
+      </p>
+      <p>
+        Este recorrido compara bailes nacidos en contextos sociales diferentes: desde calles urbanas hasta salones latinos y fenomenos pop de masas.
+        Cada estilo responde a una epoca, una musica y una forma concreta de relacionarse con el cuerpo y el ritmo.
+      </p>
+      <p>
+        En <strong>Hip Hop</strong> predomina la energia, el rebote y la actitud escenica. En <strong>Rumba</strong> aparece un control mas fino del
+        peso corporal y una expresion mas sensual y cadenciosa. La <strong>Salsa</strong> combina desplazamientos rapidos, vueltas y lectura musical
+        constante. El <strong>Twist</strong>, en cambio, popularizo la libertad individual y movimientos simples pero muy reconocibles.
+      </p>
+      <p>
+        Observa especialmente la diferencia entre: uso de brazos, trabajo de cadera, velocidad de pies, amplitud de pasos y pausas musicales.
+        Aunque todos son \"baile\", la biomecanica y la intencion comunicativa cambian bastante entre estilos.
+      </p>
+      <p>
+        Esta web usa animaciones 3D para visualizar esas diferencias de forma inmediata: al cambiar de seccion, cambia la coreografia y puedes rotar
+        el maniqui para estudiar el movimiento desde distintos angulos sin perder el hilo de la explicacion.
+      </p>
+    </section>
+
+    <section class="panel" data-dance="hiphop">
+      <h2>Hip Hop</h2>
+      <p>
+        Nacido en los barrios del Bronx (Nueva York) durante los anos 70, el hip hop mezcla musica, identidad urbana y expresion corporal.
+      </p>
+      <p>
+        En danza destaca por su energia, rebotes marcados, aislamientos y actitud. Se expandio globalmente gracias a crews, videoclips y competiciones.
+      </p>
+      <p>
+        Como lenguaje corporal, el hip hop pone mucho foco en el \"groove\": no se trata solo de ejecutar pasos, sino de sentir el pulso de la base y
+        proyectar caracter. Por eso suelen aparecer movimientos de pecho, hombros y rodillas que marcan acentos musicales con fuerza.
+      </p>
+      <p>
+        Dentro de su evolucion conviven influencias como popping, locking, freestyle y variaciones de coreografia escenica moderna. Cada escuela cambia
+        la estetica, pero mantiene la idea central de expresion personal y presencia. En el maniqui se aprecia bien por los cambios bruscos de energia.
+      </p>
+      <p>
+        Al observar esta animacion, fijate en la relacion entre el centro de gravedad y los apoyos: los desplazamientos suelen ser rapidos, con pausas
+        cortas que generan \"golpe\" visual. Esa alternancia entre tension y relajacion es una de las claves del estilo.
+      </p>
+    </section>
+
+    <section class="panel" data-dance="rumba">
+      <h2>Rumba</h2>
+      <p>
+        La rumba tiene raices afrocubanas y un fuerte componente ritmico y cultural. Se desarrollo en Cuba como forma de celebracion popular.
+      </p>
+      <p>
+        En su version de salon se reconoce por su cadencia, control corporal y juego entre pausa y acento musical.
+      </p>
+      <p>
+        A diferencia de estilos mas explosivos, la rumba trabaja la continuidad del movimiento y la transferencia de peso entre una pierna y otra con
+        mucha precision. El resultado es una danza elegante donde cada paso parece dialogar con la percusion y la melodia.
+      </p>
+      <p>
+        Tambien es importante la expresion: torso, brazos y mirada construyen una narrativa mas intima, con momentos de acercamiento y distancia.
+        En version social o escenica, esa cualidad interpretativa convierte a la rumba en un baile de gran carga emocional.
+      </p>
+      <p>
+        En el modelo 3D, observa como el movimiento de cadera no es un adorno aislado, sino consecuencia de la mecanica del paso y del control del
+        eje corporal. Esa coordinacion fina es lo que aporta la sensacion de fluidez caracteristica.
+      </p>
+    </section>
+
+    <section class="panel" data-dance="salsa">
+      <h2>Salsa</h2>
+      <p>
+        La salsa surge del dialogo musical caribeno y latino, con gran impulso en Cuba, Puerto Rico y Nueva York durante el siglo XX.
+      </p>
+      <p>
+        Es un baile social con pasos dinamicos, vueltas y trabajo de pareja. Su popularidad mundial la convirtio en simbolo de fiesta y conexion social.
+      </p>
+      <p>
+        Una de sus fortalezas es la combinacion entre estructura y libertad: existen patrones base (como pasos en linea o circulares), pero tambien un
+        amplio espacio para improvisar segun la musica. Eso permite que personas con niveles distintos compartan pista.
+      </p>
+      <p>
+        En terminos tecnicos, la salsa exige buen control del tiempo musical, cambios de direccion limpios y coordinacion entre tren superior e inferior.
+        Las vueltas, giros y marcaciones de brazos requieren precision para mantener equilibrio y claridad visual.
+      </p>
+      <p>
+        Aunque aqui se muestra en formato individual con maniqui, en contexto real destaca su naturaleza social: lider y seguidor interpretan juntos la
+        musica en tiempo real. Esa comunicacion corporal es parte esencial de su identidad.
+      </p>
+    </section>
+
+    <section class="panel" data-dance="twist">
+      <h2>Twist</h2>
+      <p>
+        Popularizado en la decada de 1960, el twist fue una revolucion en los bailes juveniles por su estilo libre y desenfadado.
+      </p>
+      <p>
+        Rompio con estructuras de pareja mas rigidas y puso el foco en el movimiento de caderas y pies, marcando una nueva estetica pop.
+      </p>
+      <p>
+        Su impacto cultural fue enorme porque simplifico el acceso al baile: no hacia falta una tecnica compleja ni una coreografia cerrada para
+        participar. Bastaba con seguir el pulso y repetir el gesto de torsion que da nombre al estilo.
+      </p>
+      <p>
+        En comparacion con otros bailes del recorrido, el twist prioriza patrones repetitivos y una energia constante, con menos dramatismo corporal
+        pero con gran efectividad visual. Esa simplicidad fue clave para su difusion en television, fiestas y cultura pop internacional.
+      </p>
+      <p>
+        En la animacion del maniqui puedes identificar bien la mecanica principal: rotacion de tronco y caderas con apoyo activo de piernas y pies.
+        Es un ejemplo claro de como un vocabulario de movimiento sencillo puede definir toda una epoca.
+      </p>
+    </section>
+
+    <section class="panel panel-neutral">
+      <h2>Gracias Por Visitar La Web</h2>
+      <p>
+        Esperamos que este recorrido por estilos de baile te haya inspirado. Vuelve a desplazarte cuando quieras para ver de nuevo cada coreografia.
+      </p>
+    </section>
+  </main>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.161.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
